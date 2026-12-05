@@ -1,0 +1,9 @@
+Un humanoïde débarque dans les hangars de l'US Air Force. Le commandement américain vient de signer un contrat pluriannuel, chiffré en millions de dollars, avec Asylon Robotics et Agility Robotics. Destination : la base aérienne de Robins, en Géorgie. Mission : confier l'inspection des aéronefs à Digit, un robot bipède à taille humaine.
+
+Pendant dix-huit mois, cet androïde rejoindra une escouade mixte de machines — drones aériens, quadrupèdes terrestres — pour assurer les contrôles minutieux et manuels que les autres plateformes ne savent pas faire. À la manoeuvre, le logiciel de commandement DroneIQ, développé par Asylon, orchestrera l'ensemble grâce à un gestionnaire de flotte dopé à l'intelligence artificielle. Concrètement, un unique opérateur pourra superviser cinq robots autonomes en même temps, voire davantage.
+
+Digit n'arrive pas novice : plus de soixante-cinq mille heures d'exploitation industrielle figurent déjà à son compteur. L'objectif affiché est ambitieux — réduire jusqu'à moitié le temps consacré aux inspections techniques des appareils militaires.
+
+L'humain reste aux commandes. Mais la machine s'installe durablement dans le hangar.
+
+Abonnez-vous, c'est gratuit et ça informe gros !
